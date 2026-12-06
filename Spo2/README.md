@@ -57,4 +57,6 @@ Both the sensor and the display share the same I²C bus.
 - Results can be affected by finger position, movement, skin temperature, and lighting.
 
 ## License
-*(Add your license here, e.g. MIT, CERN-OHL for hardware)*
+This material is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license (CC-BY-NC-SA 4.0)
+
+http://creativecommons.org/licenses/by-nc-sa/4.0/
