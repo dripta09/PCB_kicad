@@ -6,9 +6,6 @@
 
 A simple 5V infrared obstacle detection board for Arduino. It uses an IR LED to emit light, an IR receiver to detect reflection from an object, and an LM358 comparator to produce a clean digital output.
 
-![PCB](docs/pcb.png)
-![Schematic](docs/schematic.png)
-
 ## Features
 
 - 5V operation, ideal for Arduino Uno / Nano
@@ -154,17 +151,10 @@ void loop() {
 
 ## Project Files
 
-```
-/
-├── README.md
-├── docs/
-│   ├── pcb.png
-│   └── schematic.png
-├── kicad/
-│   ├── ir_sensor.kicad_sch
-│   └── ir_sensor.kicad_pcb
-└── gerber/          # Export these for fabrication
-```
+- IR Sensor.kicad_pcb
+- IR Sensor.kicad_prl
+- IR Sensor.kicad_pro
+- IR Sensor.kicad_sch
 
 ## Future Improvements
 
