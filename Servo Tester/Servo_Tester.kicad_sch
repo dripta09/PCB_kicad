@@ -6,9 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "Servo_Tester")
-		(date "2025-09-04")
-		(company "MacroDot")
-		(comment 1 "Designed by Engineering Student Midhun")
+		(date "10-12-2026")
+		(company "NA")
+		(comment 1 "By Dripta")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"
